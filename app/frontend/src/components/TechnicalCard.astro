@@ -1,0 +1,45 @@
+---
+import { heroStack } from "../data/profile";
+
+const bars = [
+  { n: "01", track: "10.75rem", fill: "70%" },
+  { n: "02", track: "8.5rem", fill: "62%" },
+  { n: "03", track: "12.5rem", fill: "78%" },
+] as const;
+---
+
+<div class="tech-card cut">
+  <div class="tech-card__head">
+    <span>Full Stack / 01</span>
+    <span>ARG — 2026</span>
+  </div>
+
+  <p class="tech-card__mono" aria-hidden="true">AD</p>
+
+  <div class="tech-card__bars" aria-hidden="true">
+    {
+      bars.map((b) => (
+        <div class="bar" style={`--track:${b.track};--fill:${b.fill}`}>
+          <span>{b.n}</span>
+          <span class="bar__track">
+            <span class="bar__fill" />
+          </span>
+        </div>
+      ))
+    }
+  </div>
+
+  <img
+    class="tech-card__piece"
+    src="/pieza-3d.svg"
+    width="783"
+    height="583"
+    alt="Ilustración isométrica de una pieza técnica azul con un agujero central"
+    fetchpriority="high"
+    decoding="async"
+  />
+
+  <ul class="chips tech-card__stack" aria-label="Stack principal">
+    {heroStack.map((tech) => <li class="chip chip--outline cut">{tech}</li>)}
+  </ul>
+</div>

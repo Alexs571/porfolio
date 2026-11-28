@@ -1,0 +1,14 @@
+# Cloudflare Pages: build estático de Astro + Pages Function en functions/api/contact.ts
+name = "portfolio-alexis-da-silva"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Destinatario del formulario de contacto (no es secreto).
+CONTACT_TO = "alexisdswork@gmail.com"
+# Remitente. Sin dominio verificado en Resend solo funciona onboarding@resend.dev
+# (y solo entrega al email de la cuenta de Resend). Con dominio verificado, por ejemplo:
+# CONTACT_FROM = "Portfolio <contacto@tu-dominio.com>"
+CONTACT_FROM = "Portfolio <onboarding@resend.dev>"
+
+# RESEND_API_KEY es un SECRETO: no va aquí. Ver README (sección "Formulario de contacto").

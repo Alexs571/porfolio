@@ -1,0 +1,68 @@
+---
+import { navItems, profile } from "../data/profile";
+import Icon from "./Icon.astro";
+---
+
+<header class="site-header" data-site-header>
+  <div class="site-header__bar">
+    <a class="brand" href="/#inicio">
+      <!-- Retrato decorativo (el nombre ya está en el texto): AVIF/WebP en 1x y 2x+ -->
+      <picture>
+        <source
+          type="image/avif"
+          srcset={`${profile.avatar.base}-96.avif 96w, ${profile.avatar.base}-192.avif 192w`}
+          sizes="(min-width: 960px) 48px, 40px"
+        />
+        <img
+          class="brand__avatar"
+          src={`${profile.avatar.base}-192.webp`}
+          srcset={`${profile.avatar.base}-96.webp 96w, ${profile.avatar.base}-192.webp 192w`}
+          sizes="(min-width: 960px) 48px, 40px"
+          alt={profile.avatar.alt}
+          width="48"
+          height="48"
+          decoding="async"
+        />
+      </picture>
+      <span class="brand__name">{profile.name}</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <ul class="site-nav__list">
+        {
+          navItems.map((item) => (
+            <li>
+              <a
+                class="site-nav__link"
+                href={item.href}
+                download={item.download ? profile.cv.fileName : undefined}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="btn btn--outline btn--sm cut" href="/#contacto" data-open-contact>
+        Hablemos
+        <span class="btn__plus" aria-hidden="true"><Icon name="plus" size={12} /></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Menú de navegación"
+        data-menu-toggle
+      >
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" data-scroll-progress></span>
+  </div>
+</header>

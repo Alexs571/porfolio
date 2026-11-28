@@ -1,0 +1,70 @@
+---
+import { GITHUB_URL, LINKEDIN_URL, profile } from "../data/profile";
+import Icon from "./Icon.astro";
+import TechnicalCard from "./TechnicalCard.astro";
+
+const ticks = ["X", "100", "200", "300", "400", "500", "600", "MM"] as const;
+---
+
+<section class="hero grid-bg" id="inicio" aria-labelledby="hero-title">
+  <div class="hero__arcs" aria-hidden="true"><span></span></div>
+  <div class="hero__rails" aria-hidden="true">
+    <span class="rail rail--left"></span>
+    <span class="rail rail--right"></span>
+    <span class="rail rail--y"><span>Y</span></span>
+    <div class="rail rail--x">
+      <ul>{ticks.map((t) => <li>{t}</li>)}</ul>
+    </div>
+  </div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow hero__eyebrow">
+        <span class="eyebrow__item">{profile.role}</span>
+        <span class="eyebrow__item">{profile.location}</span>
+      </p>
+
+      <h1 class="hero__title" id="hero-title">{profile.tagline}</h1>
+      <div class="hero__rule" aria-hidden="true"></div>
+
+      <p class="hero__lead">{profile.intro}</p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary cut" href="/#contacto" data-open-contact>
+          Contactarme
+          <span class="btn__plus" aria-hidden="true"><Icon name="plus" size={14} /></span>
+        </a>
+        <a class="btn btn--outline cut" href="/#proyectos">
+          Ver proyectos
+          <span class="btn__plus" aria-hidden="true"><Icon name="plus" size={14} /></span>
+        </a>
+      </div>
+
+      <a class="cv-card cut" href={profile.cv.href} download={profile.cv.fileName}>
+        <span class="cv-card__icon" aria-hidden="true"><Icon name="download" size={20} /></span>
+        <span>
+          <span class="cv-card__title">Descargar CV</span>
+          <span class="cv-card__meta">PDF optimizado para ATS</span>
+        </span>
+      </a>
+
+      <p class="status">
+        <span class="status__dot" aria-hidden="true"></span>
+        {profile.availability}
+      </p>
+
+      <div class="hero__social">
+        <a class="btn btn--soft cut" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+          <Icon name="github" size={18} />
+          GitHub<span class="sr-only"> (se abre en una pestaña nueva)</span>
+        </a>
+        <a class="btn btn--soft cut" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+          <Icon name="linkedin" size={18} />
+          LinkedIn<span class="sr-only"> (se abre en una pestaña nueva)</span>
+        </a>
+      </div>
+    </div>
+
+    <TechnicalCard />
+  </div>
+</section>

@@ -1,0 +1,30 @@
+---
+import { projects } from "../data/projects";
+import ProjectCard from "./ProjectCard.astro";
+---
+
+<section class="section grid-bg" id="proyectos" aria-labelledby="proyectos-title">
+  <span class="section-mark" aria-hidden="true"><span>02</span></span>
+  <div class="wrap">
+    <header class="section__head section__head--split" data-reveal="left">
+      <p class="eyebrow">Proyectos seleccionados</p>
+      <h2 class="section__title" id="proyectos-title">Aprender construyendo.</h2>
+      <p class="section__lead">
+        Proyectos académicos y personales donde aplico arquitectura, modelado de datos y decisiones
+        técnicas concretas.
+      </p>
+    </header>
+
+    <div class="projects-grid">
+      {
+        projects.map((project, i) => (
+          <ProjectCard
+            project={project}
+            reveal={i === 1 ? "left" : i === 2 ? "right" : undefined}
+            revealDelay={i === 2 ? 120 : 0}
+          />
+        ))
+      }
+    </div>
+  </div>
+</section>

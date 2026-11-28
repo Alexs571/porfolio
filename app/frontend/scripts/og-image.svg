@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#DCE8FB" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="sideL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6F96F6"/><stop offset="1" stop-color="#A9C0FA"/></linearGradient>
+    <linearGradient id="sideR" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2D63F0"/><stop offset="1" stop-color="#1546C9"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#D3E0FF"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#F7FAFF"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#1558F5" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.5"/>
+  <text x="96" y="150" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#1558F5">FULL STACK DEVELOPER JR. · BUENOS AIRES, ARGENTINA</text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" letter-spacing="-3" fill="#0B1530">
+    <tspan x="96" y="270">Del problema</tspan>
+    <tspan x="96" y="360">al producto, de</tspan>
+    <tspan x="96" y="450">punta a punta.</tspan>
+  </text>
+  <path d="M96 490H420" stroke="#1558F5" stroke-width="3"/>
+  <rect x="418" y="485" width="10" height="10" fill="#F7FAFF" stroke="#1558F5" stroke-width="2"/>
+  <text x="96" y="545" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#0B1530">Alexis Da Silva</text>
+  <g transform="translate(770 190) scale(0.85)">
+    <path d="M50 160 L240 270 L240 325 L50 215 Z" fill="url(#sideL)"/>
+    <path d="M240 270 L430 160 L430 215 L240 325 Z" fill="url(#sideR)"/>
+    <path d="M240 50 L430 160 L240 270 L50 160 Z" fill="url(#top)" stroke="#1558F5" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M240 97 L325 146 L240 195 L155 146 Z" fill="#ffffff" stroke="#1558F5" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="240" cy="147" rx="21" ry="12" fill="#0B1530"/>
+  </g>
+</svg>

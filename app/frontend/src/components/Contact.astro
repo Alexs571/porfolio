@@ -1,0 +1,30 @@
+---
+import { profile } from "../data/profile";
+import Icon from "./Icon.astro";
+
+const { links } = profile;
+---
+
+<section class="contact grid-bg" id="contacto" aria-labelledby="contacto-title">
+  <div class="contact__inner" data-reveal="left">
+    <p class="eyebrow">Contacto · Próximo paso</p>
+    <h2 class="section__title" id="contacto-title">¿Buscás un desarrollador con pensamiento técnico?</h2>
+    <p class="contact__lead">
+      Estoy abierto a posiciones junior, pasantías y oportunidades donde pueda aportar, aprender y asumir
+      responsabilidades reales.
+    </p>
+    <div class="contact__actions">
+      <a class="btn btn--primary cut" href={`mailto:${links.email}`} data-open-contact>
+        Disponible para entrevistas
+        <span class="btn__plus" aria-hidden="true"><Icon name="plus" size={14} /></span>
+      </a>
+      <p class="contact__where">Buenos Aires, Argentina<br />Remoto · Híbrido · Presencial</p>
+    </div>
+  </div>
+
+  <div class="contact__code" aria-hidden="true" data-reveal="right" style="--reveal-delay: 160ms">
+    <span>AVAILABLE</span>
+    <strong>01</strong>
+    <i></i>
+  </div>
+</section>

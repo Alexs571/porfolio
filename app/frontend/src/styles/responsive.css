@@ -1,0 +1,551 @@
+/* =====================================================================
+   responsive.css · mobile-first: base (320px+) en global.css.
+   Breakpoints: 560 / 768 / 960 / 1280. Se importa después de global.css.
+   ===================================================================== */
+
+@media (min-width: 400px) {
+  .brand {
+    gap: 0.65rem;
+  }
+
+  .brand__avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .btn--sm {
+    padding-inline: 1rem;
+  }
+
+  .btn--sm .btn__plus {
+    display: inline-grid;
+  }
+}
+
+@media (min-width: 560px) {
+  .hero__actions {
+    grid-auto-flow: column;
+    justify-content: start;
+  }
+
+  .cv-card {
+    max-width: 26rem;
+  }
+
+  .tech-card {
+    padding: 1.5rem 1.5rem 1.25rem;
+  }
+
+
+  .eyebrow__item + .eyebrow__item::before {
+    content: "·";
+    margin-right: 0.75rem;
+  }
+
+  .project__foot {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .modal {
+    padding: 1.5rem;
+  }
+
+  .modal__panel {
+    max-height: calc(100dvh - 3rem);
+    padding: 2rem 2rem 1.75rem;
+  }
+
+
+
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 2rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+
+  .project {
+    padding: 1.75rem 1.75rem 1.5rem;
+  }
+
+  .project--featured {
+    grid-column: 1 / -1;
+  }
+
+  .project--featured .project__body {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2.5rem;
+    padding-block: clamp(2.5rem, 2rem + 3vw, 4.5rem);
+  }
+
+  .project__diagram {
+    display: block;
+    width: clamp(16rem, 34vw, 26rem);
+  }
+}
+
+@media (min-width: 960px) {
+  :root {
+    --gutter: 3rem;
+    --header-h: 5.5rem;
+  }
+
+  .brand {
+    gap: 0.9rem;
+  }
+
+  .brand__avatar {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  /* Navegación en línea; el botón de menú desaparece */
+  .site-header__bar {
+    flex-wrap: nowrap;
+    gap: 1rem;
+  }
+
+  .site-nav,
+  .js .site-nav {
+    display: block;
+    position: static;
+    order: 0;
+    width: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .site-nav__list,
+  .js .site-nav__list {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0.25rem;
+    max-width: none;
+  }
+
+  .site-nav__link,
+  .js .site-nav__link {
+    min-height: var(--touch);
+    padding-inline: 1rem;
+    border-bottom: 0;
+    font-size: 0.9375rem;
+  }
+
+  .site-nav__link::after {
+    left: 1rem;
+    right: 1rem;
+    bottom: 0.45rem;
+  }
+
+  .js .menu-toggle {
+    display: none;
+  }
+
+  .btn--sm {
+    min-height: 3rem;
+    padding-inline: 1.25rem;
+  }
+
+  /* Hero a dos columnas; la tarjeta de CV móvil se oculta (el CV está en el menú) */
+  .hero {
+    min-height: min(54rem, calc(100dvh - var(--header-h)));
+  }
+
+  .hero__grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 3rem;
+  }
+
+  .cv-card {
+    display: none;
+  }
+
+  .tech-card {
+    justify-self: end;
+    width: 100%;
+    max-width: 32.25rem;
+  }
+
+  .section__head--split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+    column-gap: 3rem;
+    align-items: end;
+  }
+
+  .section__head--split .eyebrow {
+    grid-column: 1 / -1;
+  }
+
+  .section__head--split .section__lead {
+    padding-bottom: 0.4rem;
+  }
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --gutter: 5rem;
+  }
+
+  .hero {
+    padding-bottom: 8rem;
+  }
+
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 32.25rem);
+    gap: 4rem;
+  }
+
+  /* Reglas técnicas: eje Y, marco punteado y escala X en milímetros */
+  .hero__rails {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    color: var(--blue);
+  }
+
+  .rail {
+    position: absolute;
+  }
+
+  .rail--left,
+  .rail--right {
+    top: 1.25rem;
+    bottom: 3.25rem;
+    border-left: var(--dash);
+  }
+
+  .rail--left {
+    left: 2.75rem;
+  }
+
+  .rail--right {
+    right: 2.75rem;
+  }
+
+  .rail--y {
+    left: 1.75rem;
+    top: 4rem;
+    bottom: 9rem;
+    border-left: 1px solid var(--blue);
+  }
+
+  .rail--y span {
+    position: absolute;
+    top: -1.5rem;
+    left: -0.3rem;
+  }
+
+  .rail--x {
+    left: 2.75rem;
+    right: 2.75rem;
+    bottom: 3.25rem;
+    border-top: 1px solid var(--blue-line);
+  }
+
+  .rail--x ul {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 5.8rem;
+    padding: 0.75rem 0 0 4rem;
+  }
+
+  .section-mark {
+    position: absolute;
+    top: 0;
+    left: 2.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    transform: translateX(-50%);
+    pointer-events: none;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--blue);
+  }
+
+  .section-mark::before {
+    content: "";
+    width: 1px;
+    height: calc(var(--section-y) + 2rem);
+    background: var(--blue);
+  }
+
+  .section-mark span {
+    writing-mode: vertical-rl;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Escala tipográfica de escritorio (≥561px), replicada del sitio de referencia.
+   Base móvil: global.css + tokens.css. Fuente efectiva: Arial (ver tokens.css).
+   --------------------------------------------------------------------- */
+@media (max-width: 380px) {
+  .brand {
+    font-size: 0.9375rem;
+  }
+}
+
+@media (min-width: 561px) {
+  :root {
+    --text-h1: clamp(50px, 5.2vw, 84px);
+    --text-h2: clamp(38px, 4.2vw, 68px);
+    --text-h3: clamp(30px, 3vw, 50px);
+    --tracking-label: 0.08em;
+  }
+
+  .brand,
+  .site-footer__name {
+    letter-spacing: -0.04em;
+  }
+
+  .brand {
+    font-size: clamp(1.125rem, 2vw, 1.75rem);
+  }
+
+  .btn--sm {
+    font-size: 0.875rem;
+  }
+
+  .eyebrow {
+    font-size: 0.875rem;
+    line-height: 1;
+    letter-spacing: 0.08em;
+  }
+
+  .hero__title {
+    line-height: 0.99;
+    letter-spacing: -0.06em;
+  }
+
+  .hero__lead {
+    font-size: clamp(1.0625rem, 1.45vw, 1.375rem);
+    line-height: 1.65;
+  }
+
+  .section__lead,
+
+
+
+  .status {
+    font-size: 0.8125rem;
+  }
+
+  .tech-card__head {
+    font-size: 0.8125rem;
+  }
+
+  .tech-card__mono {
+    font-size: clamp(6.625rem, 10vw, 9.375rem);
+  }
+
+  .project__num,
+  .project__status {
+    font-size: 0.6875rem;
+  }
+
+  .project .chip {
+    font-size: 0.625rem;
+  }
+
+  .project__desc {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .modal__title {
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+
+  .modal__desc {
+    font-size: 0.9375rem;
+    line-height: 1.45;
+  }
+
+  .field__label {
+    font-size: 0.6875rem;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Secciones sincronizadas con el sitio de referencia (Sobre mí, Habilidades,
+   Mi forma de trabajar, Contacto, Footer).
+   --------------------------------------------------------------------- */
+@media (min-width: 561px) {
+  .about-copy {
+    margin-block: 5rem;
+  }
+
+  .about-copy p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+  }
+
+  .about-copy .large-copy {
+    font-size: clamp(1.375rem, 2.2vw, 2.125rem);
+    line-height: 1.42;
+  }
+
+  .facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .facts-grid__item,
+  .skill-matrix__group {
+    padding: 1.75rem;
+  }
+
+  .facts-grid__item {
+    min-height: 13.125rem;
+  }
+
+  .facts-grid__title {
+    margin: 2.625rem 0 0.75rem;
+  }
+
+  .skill-matrix {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 4.375rem;
+  }
+
+  .skill-matrix__group {
+    min-height: 18.75rem;
+  }
+
+  .skill-matrix__title {
+    margin: 2.75rem 0 1.75rem;
+  }
+
+  .work-method {
+    margin-top: 2.25rem;
+    padding: 1.75rem;
+  }
+
+  .contact {
+    min-height: 38.125rem;
+    padding: clamp(5.625rem, 10vw, 9.0625rem) clamp(1.5rem, 9vw, 9.0625rem);
+  }
+
+  .contact__lead {
+    margin-top: 2rem;
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+
+  .contact__actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2.5rem;
+  }
+
+  .contact__actions .btn {
+    width: auto;
+  }
+
+  .site-footer {
+    padding-inline: clamp(1.5rem, 5vw, 4.75rem);
+  }
+}
+
+@media (min-width: 961px) {
+  .about-copy {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: start;
+    gap: clamp(2.5rem, 8vw, 8.75rem);
+  }
+
+  .facts-grid,
+  .skill-matrix {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .work-method {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.875rem;
+  }
+
+  .contact {
+    grid-template-columns: minmax(0, 1fr) 16.25rem;
+  }
+
+  .contact__code {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 18.75rem;
+    border-left: 1px solid var(--blue);
+    color: var(--blue);
+  }
+
+  .contact__code span {
+    position: absolute;
+    top: 0;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    writing-mode: vertical-rl;
+  }
+
+  .contact__code strong {
+    font-size: 6.875rem;
+    letter-spacing: -0.1em;
+  }
+
+  .contact__code i {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    border-bottom: 1px dashed var(--blue);
+  }
+
+  .site-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.875rem;
+    min-height: 6.875rem;
+  }
+}
+
+/* Cabecera de sección en dos columnas (etiqueta a la izquierda, título a la derecha): Sobre mí y Habilidades */
+@media (min-width: 961px) {
+  .section__head--aside {
+    grid-template-columns: minmax(0, 0.95fr) minmax(22.5rem, 0.85fr);
+    align-items: end;
+    column-gap: clamp(3.125rem, 8vw, 8.75rem);
+  }
+}
+
+.contact__inner .eyebrow {
+  margin-bottom: 1.875rem;
+}
+
+@media (min-width: 561px) {
+  .js [data-reveal] {
+    --reveal-x: 3rem;
+  }
+}

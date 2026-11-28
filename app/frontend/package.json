@@ -1,0 +1,25 @@
+{
+  "name": "portfolio-alexis-da-silva",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "optimize:assets": "node scripts/optimize-assets.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "pages:dev": "astro build && npx wrangler pages dev dist"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5",
+    "svgo": "^4.1.0"
+  }
+}

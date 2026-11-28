@@ -1,0 +1,244 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Alexis Da Silva)
+/CreationDate (D\07220261124190158\05503\04700\047)
+/Creator (anonymous)
+/Keywords (Full Stack Developer Junior\054 Java\054 Spring Boot\054 React\054 TypeScript\054 REST API\054 JPA\054 Hibernate\054 PostgreSQL\054 SQL\054 Git\054 UTN)
+/ModDate (D\07220261124190158\05503\04700\047)
+/Subject (Curriculum vitae optimizado para sistemas ATS)
+/Title (CV \055 Alexis Da Silva \055 Full Stack Developer Junior)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Annots [ 5 0 R ]
+/Contents 6 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 7 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Alexs571)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 145 758.8898 245 769.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/Length 6014
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.043137 .094118 .188235 rg
+BT /F2 24 Tf 28.8 TL ET
+BT 1 0 0 1 42 799.8898 Tm (ALEXIS DA SILVA) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 42 777.8898 Tm (FULL STACK DEVELOPER JUNIOR) Tj T* ET
+.27451 .32549 .415686 rg
+BT /F1 8.8 Tf 10.56 TL ET
+BT 1 0 0 1 42 760.8898 Tm (Buenos Aires, Argentina  |  github.com/Alexs571) Tj T* ET
+.082353 .368627 .937255 RG
+1.3 w
+n 42 748.8898 m 553.2756 748.8898 l S
+.082353 .368627 .937255 rg
+BT /F2 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 42 726.8898 Tm (PERFIL PROFESIONAL) Tj T* ET
+.721569 .811765 1 RG
+.7 w
+n 158.1472 729.8898 m 553.2756 729.8898 l S
+BT /F1 9.2 Tf 11.04 TL ET
+.27451 .32549 .415686 rg
+BT 1 0 0 1 42 709.8898 Tm (Estudiante de segundo a\361o de la Tecnicatura Universitaria en Programaci\363n en la UTN, orientado al desarrollo Full Stack.) Tj T* ET
+BT 1 0 0 1 42 697.8898 Tm (Construyo aplicaciones web y APIs REST con Java, Spring Boot, React y TypeScript. Mi experiencia en matricer\355a,) Tj T* ET
+BT 1 0 0 1 42 685.8898 Tm (programaci\363n CNC y modelado 3D aporta precisi\363n, criterio t\351cnico y resoluci\363n estructurada de problemas.) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 42 666.8898 Tm (EDUCACI\323N) Tj T* ET
+.721569 .811765 1 RG
+.7 w
+n 110.128 669.8898 m 553.2756 669.8898 l S
+BT /F2 9.5 Tf 11.4 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 649.8898 Tm (UTN - Tecnicatura Universitaria en Programaci\363n) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.27451 .32549 .415686 rg
+BT 1 0 0 1 42 637.8898 Tm (En curso - segundo a\361o) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 42 618.8898 Tm (HABILIDADES T\311CNICAS) Tj T* ET
+.721569 .811765 1 RG
+.7 w
+n 169.3312 621.8898 m 553.2756 621.8898 l S
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 601.8898 Tm (Lenguajes: Java 21, TypeScript, JavaScript, SQL, HTML5, CSS3) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 589.8898 Tm (Backend: Spring Boot, APIs REST, JPA, Hibernate, arquitectura por capas) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 577.8898 Tm (Frontend: React, Vite, interfaces web responsivas) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 565.8898 Tm (Datos: PostgreSQL, H2, MongoDB, modelado relacional) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 553.8898 Tm (Herramientas: Git, GitHub, Gradle, Postman, IntelliJ IDEA, Visual Studio Code) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 42 534.8898 Tm (PROYECTOS) Tj T* ET
+.721569 .811765 1 RG
+.7 w
+n 112.2784 537.8898 m 553.2756 537.8898 l S
+BT /F2 9.5 Tf 11.4 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 517.8898 Tm (FoodStore - API REST de gesti\363n de comidas y pedidos) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 44 505.8898 Tm (-) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 55 505.8898 Tm (Dise\361o de cat\341logo, carrito, autenticaci\363n, roles y baja l\363gica. Tecnolog\355as: Java 21, Spring Boot, JPA y PostgreSQL.) Tj T* ET
+BT 1 0 0 1 55 493.8898 Tm (Proyecto universitario finalizado.) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 479.8898 Tm (Stock de herramientas - Soluci\363n para matricer\355a) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 44 467.8898 Tm (-) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 55 467.8898 Tm (Dise\361o de un sistema local para administrar herramientas, medidas y movimientos de stock desde tres puestos en red.) Tj T* ET
+BT 1 0 0 1 55 455.8898 Tm (Tecnolog\355as previstas: Java, Spring Boot y PostgreSQL.) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 441.8898 Tm (Plataforma coach-atleta - Arquitectura modular) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 44 429.8898 Tm (-) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 55 429.8898 Tm (Modelado de m\363dulos para atletas, rutinas, progreso y nutrici\363n con enfoque de dominio, SQL, APIs REST y experiencia) Tj T* ET
+BT 1 0 0 1 55 417.8898 Tm (de usuario.) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 42 400.8898 Tm (EXPERIENCIA T\311CNICA INDUSTRIAL) Tj T* ET
+.721569 .811765 1 RG
+.7 w
+n 223.2064 403.8898 m 553.2756 403.8898 l S
+BT /F2 9.5 Tf 11.4 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 42 383.8898 Tm (Matricer\355a y procesos de fabricaci\363n) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 44 371.8898 Tm (-) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 55 371.8898 Tm (Programaci\363n de m\341quinas CNC y preparaci\363n de procesos de mecanizado.) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 44 357.8898 Tm (-) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 55 357.8898 Tm (Modelado de piezas en 3D, preparaci\363n y puesta a punto de m\341quinas.) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 44 343.8898 Tm (-) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+.043137 .094118 .188235 rg
+BT 1 0 0 1 55 343.8898 Tm (Diagn\363stico de problemas y trabajo con tolerancias donde la precisi\363n es cr\355tica.) Tj T* ET
+.082353 .368627 .937255 rg
+BT /F2 9.6 Tf 11.52 TL ET
+BT 1 0 0 1 42 326.8898 Tm (OBJETIVO PROFESIONAL) Tj T* ET
+.721569 .811765 1 RG
+.7 w
+n 172.5568 329.8898 m 553.2756 329.8898 l S
+BT /F1 9.2 Tf 11.04 TL ET
+.27451 .32549 .415686 rg
+BT 1 0 0 1 42 309.8898 Tm (Incorporarme a un equipo de desarrollo en una posici\363n junior o pasant\355a para aportar una base t\351cnica s\363lida, aprender) Tj T* ET
+BT 1 0 0 1 42 297.8898 Tm (buenas pr\341cticas y asumir responsabilidades reales.) Tj T* ET
+.27451 .32549 .415686 rg
+BT /F1 7.5 Tf 9 TL ET
+BT 1 0 0 1 351.0906 25 Tm (Portfolio y c\363digo disponibles en los enlaces del encabezado) Tj T* ET
+ 
+
+endstream
+endobj
+7 0 obj
+<<
+/F1 8 0 R
+/F2 9 0 R
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000548 00000 n 
+0000000607 00000 n 
+0000000656 00000 n 
+0000000873 00000 n 
+0000001057 00000 n 
+0000007123 00000 n 
+0000007164 00000 n 
+0000007271 00000 n 
+trailer
+<<
+/Size 10
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+7383
+%%EOF

@@ -1,0 +1,91 @@
+---
+import { profile } from "../data/profile";
+import Icon from "./Icon.astro";
+---
+
+<!--
+  Modal de contacto. Oculto por defecto: sin JS, los botones "Hablemos" funcionan como enlaces (#contacto / mailto).
+  Al enviar, src/scripts/contact-modal.ts hace POST /api/contact (functions/api/contact.ts -> Resend).
+-->
+<div class="modal" id="contact-modal" data-contact-modal hidden>
+  <div
+    class="modal__panel cut"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contact-title-modal"
+    aria-describedby="contact-desc-modal"
+    tabindex="-1"
+    data-modal-panel
+  >
+    <button class="modal__close" type="button" aria-label="Cerrar formulario de contacto" data-modal-close>
+      <Icon name="close" size={20} />
+    </button>
+
+    <p class="eyebrow">Contacto</p>
+    <h2 class="modal__title" id="contact-title-modal">Hablemos</h2>
+    <p class="modal__desc" id="contact-desc-modal">
+      Contame en qué puedo ayudarte y te respondo por email a la brevedad.
+    </p>
+
+    <form class="form" novalidate data-contact-form data-recipient={profile.links.email}>
+      <div class="field">
+        <label class="field__label" for="cf-name">Nombre</label>
+        <input
+          class="field__control"
+          id="cf-name"
+          name="name"
+          type="text"
+          autocomplete="name"
+          required
+          minlength="2"
+          maxlength="80"
+          aria-describedby="cf-name-error"
+        />
+        <p class="field__error" id="cf-name-error" hidden></p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="cf-email">Email</label>
+        <input
+          class="field__control"
+          id="cf-email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          inputmode="email"
+          required
+          maxlength="120"
+          aria-describedby="cf-email-error"
+        />
+        <p class="field__error" id="cf-email-error" hidden></p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="cf-message">Mensaje</label>
+        <textarea
+          class="field__control"
+          id="cf-message"
+          name="message"
+          rows="4"
+          required
+          minlength="10"
+          maxlength="1500"
+          aria-describedby="cf-message-error"></textarea>
+        <p class="field__error" id="cf-message-error" hidden></p>
+      </div>
+
+      <!-- Honeypot antispam: las personas no lo ven ni lo alcanzan con el teclado. -->
+      <div class="form__hp" aria-hidden="true">
+        <label for="cf-website">No completar este campo</label>
+        <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <p class="form__status" id="cf-status" role="status" aria-live="polite" data-form-status></p>
+
+      <button class="btn btn--primary cut" type="submit" data-form-submit>
+        <span data-submit-label>Enviar mensaje</span>
+        <span class="btn__plus" aria-hidden="true"><Icon name="plus" size={14} /></span>
+      </button>
+    </form>
+  </div>
+</div>

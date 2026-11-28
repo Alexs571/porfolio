@@ -1,0 +1,2 @@
+# Copiar a .dev.vars (ignorado por git) para `npm run pages:dev`. Nunca subir la clave real.
+RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx

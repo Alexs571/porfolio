@@ -1,0 +1,23 @@
+---
+import Icon from "../components/Icon.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Página no encontrada · Alexis Da Silva"
+  description="La página que buscás no existe. Volvé al portfolio de Alexis Da Silva."
+  noindex
+>
+  <div class="wrap not-found">
+    <p class="eyebrow">Error 404</p>
+    <p class="not-found__code" aria-hidden="true">404</p>
+    <h1 class="section__title">Esta página no existe.</h1>
+    <p class="section__lead">
+      El enlace puede estar roto o la página se movió. Volvé al inicio para ver los proyectos.
+    </p>
+    <a class="btn btn--primary cut" href="/">
+      Volver al inicio
+      <span class="btn__plus" aria-hidden="true"><Icon name="plus" size={14} /></span>
+    </a>
+  </div>
+</BaseLayout>

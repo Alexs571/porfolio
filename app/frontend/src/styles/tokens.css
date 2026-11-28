@@ -1,0 +1,71 @@
+/* Tokens de diseño: estilo "plano técnico". Solo modo claro (el lenguaje visual es papel milimetrado). */
+:root {
+  color-scheme: light;
+
+  /* Color */
+  --paper: #f7faff;
+  --paper-raised: #ffffff;
+  --grid: #dde8fb;
+  --grid-soft: #e9f0fd;
+  --blue: #1558f5;
+  --blue-strong: #0f45c9;
+  --blue-tint: #eaf1ff;
+  --blue-line: #9fbbf5;
+  --navy: #0b1530;
+  --ink-soft: #3b4863; /* 8.9:1 sobre --paper */
+  --ink-mute: #56627c; /* 5.9:1 sobre --paper */
+  --green: #0a7a4b; /* 5.4:1 sobre blanco */
+  --green-dot: #1fa463;
+  --error: #b42318; /* 6.5:1 sobre blanco */
+  --focus: #1558f5;
+
+  /* Tipografía. El sitio de referencia declara Geist, pero sus .woff2 devuelven 404, así que
+     lo que se ve (y lo que se replica) es el respaldo: Arial. Para usar Geist, alojarla en public/
+     y anteponerla aquí. Arial solo tiene 400 y 700: todo peso >= 600 se ve en negrita. */
+  --font-sans: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.0625rem; /* 17px */
+  --text-h1: clamp(2.375rem, 12vw, 3.125rem); /* móvil: 38-50px */
+  --text-h2: clamp(2.125rem, 10vw, 2.75rem); /* móvil: 34-44px */
+  --text-h3: clamp(1.75rem, 9vw, 2.375rem); /* móvil: 28-38px */
+  --tracking-display: -0.055em;
+  --tracking-label: 0.06em;
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --section-y: clamp(5.625rem, 10vw, 9.0625rem); /* 90-145px, como la referencia */
+  --gutter: 1.125rem;
+  --wrap: 77.5rem; /* 1240px */
+  --header-h: 4.25rem;
+  --touch: 2.75rem; /* 44px */
+
+  /* Forma */
+  --cut: 0.75rem; /* corte diagonal pequeño (botones, chips) */
+  --cut-card: 1.5rem; /* corte diagonal de tarjetas */
+  --border: 1px solid var(--blue-line);
+  --border-ink: 1px solid var(--navy);
+  --dash: 1px dashed var(--blue-line);
+
+  /* Movimiento */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t-fast: 180ms;
+  --t-base: 320ms;
+  --t-reveal: 900ms;
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1); /* salida larga y suave (easeOutQuint) */
+
+  /* Capas */
+  --z-header: 50;
+  --z-progress: 51;
+  --z-modal: 100;
+}

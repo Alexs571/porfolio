@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Binarios: nunca convertir finales de línea (romperia los offsets del PDF)
+*.pdf binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.avif binary

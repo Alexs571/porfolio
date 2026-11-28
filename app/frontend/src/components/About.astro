@@ -1,0 +1,34 @@
+---
+import { profile } from "../data/profile";
+
+const [lead, ...rest] = profile.about;
+---
+
+<section class="section" id="sobre-mi" aria-labelledby="sobre-mi-title">
+  <span class="section-mark" aria-hidden="true"><span>01</span></span>
+  <div class="wrap about">
+    <header class="section__head section__head--aside" data-reveal="left">
+      <p class="eyebrow">Sobre mí</p>
+      <h2 class="section__title" id="sobre-mi-title">De la precisión industrial al desarrollo de software.</h2>
+    </header>
+
+    <div class="about-copy">
+      <p class="large-copy" data-reveal="left" style="--reveal-delay: 100ms">{lead}</p>
+      <div class="about-copy__rest" data-reveal="right" style="--reveal-delay: 200ms">
+        {rest.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </div>
+
+    <ol class="facts-grid cut" role="list" data-reveal style="--reveal-delay: 260ms">
+      {
+        profile.facts.map((fact, i) => (
+          <li class="facts-grid__item">
+            <span class="facts-grid__num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+            <strong class="facts-grid__title">{fact.title}</strong>
+            <p>{fact.text}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>

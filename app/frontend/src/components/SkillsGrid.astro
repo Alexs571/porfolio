@@ -1,0 +1,41 @@
+---
+import { skillGroups, workMethod } from "../data/skills";
+---
+
+<section class="section" id="habilidades" aria-labelledby="habilidades-title">
+  <span class="section-mark" aria-hidden="true"><span>03</span></span>
+  <div class="wrap">
+    <header class="section__head section__head--aside" data-reveal="right">
+      <p class="eyebrow">Habilidades</p>
+      <h2 class="section__title" id="habilidades-title">Un stack enfocado en construir productos mantenibles.</h2>
+    </header>
+
+    <div class="skill-matrix" data-reveal style="--reveal-delay: 100ms">
+      {
+        skillGroups.map((group) => (
+          <section class="skill-matrix__group" aria-labelledby={`skills-${group.id}`}>
+            <span class="skill-matrix__code" aria-hidden="true">{group.code}</span>
+            <h3 class="skill-matrix__title" id={`skills-${group.id}`}>{group.title}</h3>
+            <ul class="skill-matrix__list">
+              {group.items.map((item) => <li>{item}</li>)}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+
+    <div class="work-method" data-reveal="left" style="--reveal-delay: 180ms">
+      <p class="work-method__label" id="metodo-title">Mi forma de trabajar</p>
+      <ol class="work-method__steps" role="list" aria-labelledby="metodo-title">
+        {
+          workMethod.map((step, i) => (
+            <li>
+              <span aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+              <strong>{step}</strong>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</section>
