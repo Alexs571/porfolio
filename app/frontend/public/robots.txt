@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: actualizar con el dominio real al publicar.
-Sitemap: https://alexis-da-silva.example.com/sitemap-index.xml
+Sitemap: https://alexisdasilva.com/sitemap-index.xml
